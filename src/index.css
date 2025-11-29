@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Contoh theme var untuk warna primary (setara extend colors di v3) */
+@theme {
+  --color-primary-50: #eff6ff;
+  --color-primary-500: #2563eb;
+  --color-primary-600: #1d4ed8;
+}
+
+/* Global style app */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-slate-900;
+  /* dark mode nanti kita atur lagi via ThemeProvider + @custom-variant */
+}
