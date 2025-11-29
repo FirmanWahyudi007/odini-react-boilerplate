@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "lint": "eslint \"src/**/*.{ts,tsx}\"",
     "format": "prettier --write \"src/**/*.{ts,tsx,css,md}\"",
+    "lint:fix": "eslint src --fix && prettier --write --list-different src",
     "check": "prettier --check . && eslint --fix",
     "prepare": "husky"
   },
