@@ -17,23 +17,25 @@ A modern, production-ready React TypeScript boilerplate built with Vite, featuri
 
 ## 🚀 Quick Start
 
-### Prerequisites
-
-- Node.js 18+
-- Bun (recommended) or npm/yarn
-
-### Installation
+### Create New Project
 
 ```bash
-# Clone the repository
-git clone <repository-url>
-cd odini-react-boilerplate
+# Create a new project using bunx degit
+bunx degit FirmanWahyudi007/odini-react-boilerplate new-project-name
+
+# Navigate to your new project
+cd new-project-name
 
 # Install dependencies
 bun install
 # or
 npm install
 ```
+
+### Prerequisites
+
+- Node.js 18+
+- Bun (recommended) or npm/yarn
 
 ### Development
 
@@ -67,14 +69,14 @@ src/
 
 ## 🛠️ Available Scripts
 
-| Script | Description |
-|--------|-------------|
-| `bun dev` | Start development server with HMR |
-| `bun build` | Build for production with type checking |
-| `bun preview` | Preview production build locally |
-| `bun lint` | Run ESLint on source files |
-| `bun format` | Format code with Prettier |
-| `bun check` | Run both linting and formatting checks |
+| Script        | Description                             |
+| ------------- | --------------------------------------- |
+| `bun dev`     | Start development server with HMR       |
+| `bun build`   | Build for production with type checking |
+| `bun preview` | Preview production build locally        |
+| `bun lint`    | Run ESLint on source files              |
+| `bun format`  | Format code with Prettier               |
+| `bun check`   | Run both linting and formatting checks  |
 
 ## 🔧 Configuration
 
@@ -214,6 +216,7 @@ const MyComponent = () => {
 ### Pre-commit Hooks
 
 The project includes pre-commit hooks that automatically:
+
 - Run ESLint fixes
 - Format code with Prettier
 - Ensure code quality before commits
